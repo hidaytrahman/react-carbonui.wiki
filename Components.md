@@ -35,3 +35,16 @@ import { Input } from "react-carbonui";
 
 <img width="183" alt="image" src="https://user-images.githubusercontent.com/9712111/221781513-5cb11d4f-f38a-4dae-b6d2-6099a8f8246c.png">
 
+## Textarea
+[Textarea Component Demo](https://lipjtb.csb.app/)
+
+```javascript
+import { Textarea } from "react-carbonui";
+
+// Use it in the component
+<Textarea fullWidth placeholder="Enter text here" />
+
+```
+
+<img width="1163" alt="image" src="https://user-images.githubusercontent.com/9712111/221789066-269969ce-52f4-4306-9e74-fe51eb5f1b2a.png">
+
