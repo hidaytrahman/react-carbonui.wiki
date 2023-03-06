@@ -48,3 +48,14 @@ import { Textarea } from "react-carbonui";
 
 <img width="1163" alt="image" src="https://user-images.githubusercontent.com/9712111/221789066-269969ce-52f4-4306-9e74-fe51eb5f1b2a.png">
 
+
+## Alert
+
+```javascript
+import { Alert } from "react-carbonui";
+
+// Use it in the component
+<Alert message="Enter message here" />
+
+```
+<img width="1190" alt="image" src="https://user-images.githubusercontent.com/9712111/223089111-50a89c8e-7b00-4af1-98fd-362f1c9cb930.png">
